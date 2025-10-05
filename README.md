@@ -1,9 +1,9 @@
 # Kanban TODO App - Full Stack Project
 
 Dự án xây dựng ứng dụng quản lý công việc theo mô hình Kanban board với FastAPI backend và Vanilla JavaScript frontend.
-
+Tien
 ## Cấu trúc dự án
-t
+tls
 ```
 kanban-todo-project/
 ├── kanban-todo-api/          # Backend (FastAPI)
